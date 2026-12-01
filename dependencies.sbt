@@ -45,7 +45,7 @@ libraryDependencies +=
  * @see [[https://www.scalatest.org/]]
  */
 libraryDependencies ++=
-  "org.scalamock" %% "scalamock" % "5.2.0" % Test ::
+  "org.scalamock" %% "scalamock" % "7.6.3" % Test ::
     Nil
 
 /**
